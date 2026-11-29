@@ -42,13 +42,16 @@ permalink: "/en/"
 
 Our project includes statistical packages in *Stata* and *R* which ease the extraction, manipulation, visualization, and analysis of Brazilian data.
 
-<div class="logo-container-small" style="position: relative;">
-    <h2> Visit our GitHub project </h2>
-    <img src="{{ site.baseurl }}/assets/img/github-mark.png" alt="GitHub">
-    <a href="https://github.com/datazoompuc" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1;" target="_blank"></a>
+<div class="package-links home-github">
+  {% include github-card.html url="https://github.com/datazoompuc" label="Visit our GitHub project" new_tab=true %}
 </div>
 
-In case Data Zoom has helped in a study you've written, please <a href="{{ site.baseurl }}/{{ page.lang }}/citacao/"> cite us</a>. See also the <a href="{{ site.baseurl }}/en/ecosystem/">Data Zoom ecosystem overview</a>.
+<section class="home-citation" aria-labelledby="home-citation-title">
+  <h2 id="home-citation-title"><a href="{{ '/en/citacao/' | relative_url }}">How to cite Data Zoom</a></h2>
+  <a href="{{ '/en/citacao/' | relative_url }}#examples-of-work-that-used-data-zoom">Explore academic work that used Data Zoom</a>
+</section>
+
+See also the [Data Zoom ecosystem overview]({{ '/en/ecosystem/' | relative_url }}).
 
 <div style="margin: 2rem 0; padding: 1.25rem 1.5rem; border: 1px solid #d9d9d9; border-radius: 8px; background: #f8f9fb;">
     <h3 style="margin-top: 0;">DataZoom Laboratory</h3>

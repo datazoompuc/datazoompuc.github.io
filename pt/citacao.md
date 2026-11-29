@@ -76,7 +76,7 @@ pre {
 
 Caso o Data Zoom tenha ajudado em algum estudo escrito por você, pedimos que envie uma cópia para [datazoom@econ.puc-rio.br](mailto:datazoom@econ.puc-rio.br). Nós vamos adorar saber mais sobre os estudos que ajudamos a gerar. Artigos enviados serão acrescentados ao quadro abaixo.
 
-## Exemplos de trabalhos que utilizaram o Data Zoom
+## Exemplos de trabalhos que utilizaram o Data Zoom {#exemplos-de-trabalhos-que-utilizaram-o-data-zoom}
 
 <div class="scroll-box">
   <h3> Artigos publicados </h3>

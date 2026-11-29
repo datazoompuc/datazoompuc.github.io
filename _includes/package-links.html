@@ -12,10 +12,7 @@
   {% assign visualization_label = "Explore the visualizations" %}
 {% endif %}
 <nav class="package-links" aria-label="{{ nav_label }}">
-  <a class="logo-container-small" href="{{ github_url }}"{% if include.new_tab %} target="_blank" rel="noopener"{% endif %}>
-    <span>{{ github_label }}</span>
-    <img src="{{ '/assets/img/github-mark.png' | relative_url }}" alt="">
-  </a>
+  {% include github-card.html url=github_url label=github_label new_tab=include.new_tab %}
   {% if visualization_url %}
     <a class="logo-container-small package-link-visualizations" href="{{ site.url }}{{ visualization_url }}">
       <span>{{ visualization_label }}</span>

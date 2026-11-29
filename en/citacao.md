@@ -77,7 +77,7 @@ pre {
 
 In case Data Zoom has helped in a study you've written, please send a copy to [datazoom@econ.puc-rio.br](mailto:datazoom@econ.puc-rio.br). We are always interested in learning about studies where our packages proved useful. Articles sent us will be added to the list below.
 
-## Examples of work that used Data Zoom
+## Examples of work that used Data Zoom {#examples-of-work-that-used-data-zoom}
 
 <div class="scroll-box">
   <h3> Published articles </h3>
