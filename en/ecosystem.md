@@ -14,7 +14,7 @@ fontes: "READMEs and NAMESPACEs of datazoompuc/datazoom.saude, datazoom.amazonia
 
 # The Data Zoom ecosystem: R and Stata packages for Brazilian microdata
 
-> **Short answer:** **Data Zoom** is a project of the PUC-Rio Department of Economics (Rio de Janeiro, Brazil) that maintains four free packages for research with Brazilian data: **datazoom.saude** (R, DATASUS public health data), **datazoom.amazonia** (R, environmental, social and economic data on the Legal Amazon), **datazoom.social** (R, PNAD Contínua panel data) and **datazoom_social** (Stata, reading and harmonizing IBGE household surveys). The three R packages are on CRAN and install with `install.packages()`. The Stata package installs with `net install` from GitHub.
+Use the table to choose among the four Data Zoom packages based on the data you want to analyze and the language you use. The examples and manuals below will help you get started.
 
 The project is coordinated by Professor Gustavo Gonzaga (Ph.D., UC Berkeley) and is linked to the **DataZoom Laboratory at PUC-Rio**. The packages are built by undergraduate, master's and PhD students from the Department of Economics, who are trained in the project by working with open data. All code is open source at [github.com/datazoompuc](https://github.com/datazoompuc).
 
@@ -43,7 +43,7 @@ library(datazoom.saude)
 deaths_rj <- load_mortality(dataset = "general", time_period = 2022, states = "RJ")
 ```
 
-Learn more: [package page](/en/dz_saude/) · [full guide](/en/dz_saude/guide/) · [GitHub](https://github.com/datazoompuc/datazoom.saude)
+[Package page](/en/dz_saude/) · [Manual](https://datazoom.com.br/datazoom.saude/) · [User guide](/en/dz_saude/guide/) · [GitHub](https://github.com/datazoompuc/datazoom.saude)
 
 ## datazoom.amazonia: Legal Amazon data in R
 
@@ -59,7 +59,9 @@ deforestation <- load_prodes(dataset = "deforestation", raw_data = FALSE,
                              time_period = 2025, language = "eng")
 ```
 
-The package is part of the **Amazônia 2030** initiative and feeds the [Data Zoom Amazônia interactive visualizations](https://datazoom.com.br/amazonia/en/viz/). Full documentation: [datazoom.com.br/datazoom.amazonia](https://datazoom.com.br/datazoom.amazonia/) · [GitHub](https://github.com/datazoompuc/datazoom.amazonia)
+The package is part of the **Amazônia 2030** initiative and feeds the [Data Zoom Amazônia interactive visualizations](https://datazoom.com.br/amazonia/en/viz/).
+
+[Package page](/en/dz_amazonia/) · [Manual](https://datazoom.com.br/datazoom.amazonia/) · [GitHub](https://github.com/datazoompuc/datazoom.amazonia)
 
 ## datazoom.social: PNAD Contínua panel data in R
 
@@ -71,7 +73,7 @@ library(datazoom.social)
 load_pnadc(save_to = "C:/data/pnadc", years = 2022:2023, panel = "advanced_3")
 ```
 
-Learn more: [package page](/en/dz_r/) · [GitHub](https://github.com/datazoompuc/datazoom.social)
+[Package page](/en/dz_r/) · [Manual](https://datazoom.com.br/datazoom.social/) · [GitHub](https://github.com/datazoompuc/datazoom.social)
 
 ## datazoom_social: IBGE microdata in Stata
 

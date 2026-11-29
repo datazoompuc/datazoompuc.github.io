@@ -1,0 +1,24 @@
+{% assign r_package = site.data.r_packages[page.ref] %}
+{% assign guide_url = r_package.guide[page.lang] %}
+{% assign visualization_url = r_package.visualizations[page.lang] %}
+{% if page.lang == "pt" %}
+  {% assign nav_label = "Recursos do pacote" %}
+  {% assign manual_label = "Manual do pacote" %}
+  {% assign guide_label = "Guia de uso" %}
+  {% assign visualization_label = "Visualizações interativas" %}
+{% else %}
+  {% assign nav_label = "Package resources" %}
+  {% assign manual_label = "Package manual" %}
+  {% assign guide_label = "User guide" %}
+  {% assign visualization_label = "Interactive visualizations" %}
+{% endif %}
+<nav class="package-links" aria-label="{{ nav_label }}">
+  <a class="btn btn-primary" href="{{ site.url }}/{{ r_package.name }}/">{{ manual_label }}</a>
+  {% if guide_url %}
+    <a id="guide" href="{{ guide_url | relative_url }}">{{ guide_label }}</a>
+  {% endif %}
+  {% if visualization_url %}
+    <a href="{{ site.url }}{{ visualization_url }}">{{ visualization_label }}</a>
+  {% endif %}
+  <a href="https://github.com/datazoompuc/{{ r_package.name }}">GitHub</a>
+</nav>

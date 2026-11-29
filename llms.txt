@@ -58,6 +58,12 @@ Key facts:
 - [datazoom_social Stata on GitHub](https://github.com/datazoompuc/datazoom_social_Stata): README in Portuguese and English, dictionaries and documentation.
 - [Data Zoom GitHub organization](https://github.com/datazoompuc)
 
+## Agent skills
+
+- [datazoom.saude SKILL.md](https://datazoom.com.br/skills/datazoom-saude/SKILL.md)
+- [datazoom.social SKILL.md](https://datazoom.com.br/skills/datazoom-social/SKILL.md)
+- [datazoom.amazonia SKILL.md](https://datazoom.com.br/skills/datazoom-amazonia/SKILL.md)
+
 ## Data sources accessed (producers, not Data Zoom)
 
 - [DATASUS / Ministério da Saúde](https://datasus.saude.gov.br/): SIM, SINASC, SIH/SUS, SIA/SUS, CNES, Painel de Oncologia, SI-PNI.

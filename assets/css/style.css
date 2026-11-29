@@ -380,6 +380,62 @@ a.list-group-item:hover, a.list-group-item:focus{
 	margin-bottom:30px;
 }
 
+.package-links,
+.package-notes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em 1.25em;
+}
+
+.package-links {
+  margin: 1.5em 0;
+}
+
+.package-links a:not(.btn),
+.package-notes a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.package-notes {
+  margin: 2em 0 1.5em;
+  padding-top: 0.85em;
+  border-top: 1px solid #dce3e8;
+  color: #4b5660;
+  font-size: 0.9em;
+}
+
+.package-notes small {
+  font-size: 1em;
+}
+
+.package-faq {
+  margin: 1.5em 0;
+}
+
+.package-faq summary {
+  display: list-item;
+  width: fit-content;
+  color: #336699;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.package-faq summary:hover,
+.package-faq summary:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .logo-item.package-logo {
+    display: block;
+    float: none;
+    width: 110px;
+    margin: 0 auto 1.5em;
+  }
+}
+
 .comandos{
 	font-size:14px;
 	color:#369;

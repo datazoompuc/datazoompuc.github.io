@@ -1,0 +1,15 @@
+dz_saude:
+  name: datazoom.saude
+  guide:
+    pt: /pt/dz_saude/guia/
+    en: /en/dz_saude/guide/
+dz_r:
+  name: datazoom.social
+  visualizations:
+    pt: /amazonia/pt/viz/mercado-de-trabalho/
+    en: /amazonia/en/viz/mercado-de-trabalho/
+dz_amazonia:
+  name: datazoom.amazonia
+  visualizations:
+    pt: /amazonia/pt/viz/
+    en: /amazonia/en/viz/

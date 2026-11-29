@@ -19,6 +19,8 @@
 
 Page: https://datazoom.com.br/en/dz_saude/ · Documentation: https://datazoom.com.br/datazoom.saude/ · CRAN: https://cran.r-project.org/package=datazoom.saude · GitHub: https://github.com/datazoompuc/datazoom.saude
 
+[SKILL.md for AI assistants](https://datazoom.com.br/skills/datazoom-saude/SKILL.md)
+
 datazoom.saude is an R package that downloads, cleans and standardizes public health microdata from DATASUS, the IT department of the Brazilian Unified Health System (SUS, Ministry of Health). It handles DATASUS's compressed `.dbc` files internally.
 
 ### Installation
@@ -115,6 +117,8 @@ Run `citation("datazoom.saude")` in R. Institutional citation (https://datazoom.
 
 Page: https://datazoom.com.br/en/dz_amazonia/ · Documentation: https://datazoom.com.br/datazoom.amazonia/ · CRAN: https://cran.r-project.org/package=datazoom.amazonia · GitHub: https://github.com/datazoompuc/datazoom.amazonia
 
+[SKILL.md for AI assistants](https://datazoom.com.br/skills/datazoom-amazonia/SKILL.md)
+
 datazoom.amazonia downloads and processes data on the Brazilian Amazon region from official sources (IBGE, INPE, MapBiomas and others), cleaned for analysis at municipality, state and regional levels.
 
 ### Installation
@@ -208,6 +212,8 @@ Use datazoom.amazonia for environmental, agricultural, economic and social indic
 ## 4. datazoom.social: PNAD Contínua microdata and panels (R)
 
 Page: https://datazoom.com.br/en/dz_r/ · Documentation: https://datazoom.com.br/datazoom.social/ · CRAN: https://cran.r-project.org/package=datazoom.social · GitHub: https://github.com/datazoompuc/datazoom.social
+
+[SKILL.md for AI assistants](https://datazoom.com.br/skills/datazoom-social/SKILL.md)
 
 datazoom.social downloads and processes microdata from PNAD Contínua (PNADC), IBGE's quarterly rotating-panel household survey (2012 onwards), and identifies households and individuals across waves. It builds on the PNADcIBGE package.
 

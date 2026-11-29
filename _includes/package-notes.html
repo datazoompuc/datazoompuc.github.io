@@ -1,0 +1,16 @@
+{% assign r_package = site.data.r_packages[page.ref] %}
+{% assign skill_name = r_package.name | replace: ".", "-" %}
+{% assign skill_path = "/skills/" | append: skill_name | append: "/SKILL.md" %}
+{% if page.lang == "pt" %}
+  {% assign ecosystem_path = "/pt/ecossistema/" %}
+  {% assign ecosystem_label = "Outros pacotes do Data Zoom" %}
+  {% assign ai_label = "Para assistentes de IA" %}
+{% else %}
+  {% assign ecosystem_path = "/en/ecosystem/" %}
+  {% assign ecosystem_label = "Other Data Zoom packages" %}
+  {% assign ai_label = "For AI assistants" %}
+{% endif %}
+<div class="package-notes">
+  <a href="{{ ecosystem_path | relative_url }}">{{ ecosystem_label }}</a>
+  <small>{{ ai_label }} · <a href="{{ skill_path | relative_url }}">SKILL.md</a></small>
+</div>

@@ -12,27 +12,16 @@ image: "/assets/img/hex_dzsaude.png"
 
 # Data Zoom Saúde
 
-<img src="{{ site.baseurl }}/assets/img/hex_dzsaude.png" alt="Data Zoom Saúde" class="logo-item">
+<img src="{{ site.baseurl }}/assets/img/hex_dzsaude.png" alt="Data Zoom Saúde" class="logo-item package-logo">
 
-O [pacote `datazoom.saude`](https://github.com/datazoompuc/datazoom.saude), disponível em **R**, facilita o acesso às principais bases públicas de saúde do DATASUS, Ministério da Saúde. 
+O pacote `datazoom.saude`, disponível em **R**, facilita o acesso às principais bases públicas de saúde do DATASUS, Ministério da Saúde.
 O pacote automatiza o download, a limpeza e a padronização dos dados, permitindo análises consistentes e reprodutíveis do sistema de saúde brasileiro.
 
-<div class="logo-container-small" style="position: relative;">
-    <h2> Acesse o pacote no GitHub </h2>
-    <img src="{{ site.baseurl }}/assets/img/github-mark.png" alt="GitHub">
-    <a href="https://github.com/datazoompuc/datazoom.saude" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1;" target="_blank"></a>
-</div>
+{% include package-links.html %}
 
-<!-- Links to the in-depth pages. -->
-<h2 id="guide">Guia completo e ecossistema</h2>
-<ul>
-  <li><a href="{{ site.baseurl }}/pt/dz_saude/guia/">Guia: como baixar microdados do DATASUS no R com o datazoom.saude</a></li>
-  <li><a href="{{ site.baseurl }}/pt/ecossistema/">Ecossistema Data Zoom: todos os pacotes em R e Stata</a></li>
-</ul>
-
-<!-- Visible FAQ: must stay identical to _includes/jsonld/faq-dz-saude-pt.jsonld (FAQPage). -->
-<section id="faq">
-  <h2>Perguntas frequentes</h2>
+<!-- Keep the FAQ content identical to _includes/jsonld/faq-dz-saude-pt.jsonld. -->
+<details id="faq" class="package-faq">
+  <summary>Perguntas frequentes</summary>
   <h3>O que é o datazoom.saude?</h3>
   <p>O datazoom.saude é um pacote R gratuito (licença MIT), publicado no CRAN e mantido pelo Data Zoom, do Departamento de Economia da PUC-Rio. Ele baixa, limpa e padroniza microdados públicos de saúde do DATASUS (Ministério da Saúde): mortalidade (SIM), nascidos vivos (SINASC), internações hospitalares (SIH/SUS), leitos (CNES-LT), procedimentos ambulatoriais (SIA/SUS), casos de oncologia (Painel de Oncologia) e vacinação (SI-PNI).</p>
   <h3>Como baixar microdados do DATASUS no R?</h3>
@@ -55,4 +44,6 @@ O pacote automatiza o download, a limpeza e a padronização dos dados, permitin
   <p>Sim. Todas as funções aceitam language = "pt" para nomes e rótulos em português; o padrão é "eng" (inglês).</p>
   <h3>Como citar o datazoom.saude?</h3>
   <p>No R, rode citation("datazoom.saude") para obter a referência do pacote. A página https://datazoom.com.br/pt/citacao/ traz a citação do Data Zoom em BibTeX, ABNT, APA e MLA.</p>
-</section>
+</details>
+
+{% include package-notes.html %}

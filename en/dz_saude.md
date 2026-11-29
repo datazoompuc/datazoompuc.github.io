@@ -12,28 +12,17 @@ image: "/assets/img/hex_dzsaude.png"
 
 # Data Zoom Saúde
 
-<img src="{{ site.baseurl }}/assets/img/hex_dzsaude.png" alt="Data Zoom Saúde" class="logo-item">
+<img src="{{ site.baseurl }}/assets/img/hex_dzsaude.png" alt="Data Zoom Saúde" class="logo-item package-logo">
 
-The [`datazoom.saude` package](https://github.com/datazoompuc/datazoom.saude), available in R, facilitates access to the main public health databases maintained by DATASUS, 
+The `datazoom.saude` package, available in R, facilitates access to the main public health databases maintained by DATASUS,
 Ministry of Health.
 The package automates data downloading, cleaning, and standardization, enabling consistent and reproducible analyses of the Brazilian health system.
 
-<div class="logo-container-small" style="position: relative;">
-    <h2> Access our package on GitHub </h2>
-    <img src="{{ site.baseurl }}/assets/img/github-mark.png" alt="GitHub">
-    <a href="https://github.com/datazoompuc/datazoom.saude" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1;" target="_blank"></a>
-</div>
+{% include package-links.html %}
 
-<!-- Links to the in-depth pages. -->
-<h2 id="guide">Full guide and ecosystem</h2>
-<ul>
-  <li><a href="{{ site.baseurl }}/en/dz_saude/guide/">Guide: how to download DATASUS microdata in R with datazoom.saude</a></li>
-  <li><a href="{{ site.baseurl }}/en/ecosystem/">Data Zoom ecosystem: all R and Stata packages</a></li>
-</ul>
-
-<!-- Visible FAQ: must stay identical to _includes/jsonld/faq-dz-saude-en.jsonld (FAQPage). -->
-<section id="faq">
-  <h2>FAQ</h2>
+<!-- Keep the FAQ content identical to _includes/jsonld/faq-dz-saude-en.jsonld. -->
+<details id="faq" class="package-faq">
+  <summary>Frequently asked questions</summary>
   <h3>What is datazoom.saude?</h3>
   <p>datazoom.saude is a free R package (MIT license) on CRAN, maintained by Data Zoom at the PUC-Rio Department of Economics. It downloads, cleans and standardizes Brazilian public health microdata from DATASUS (Ministry of Health): mortality (SIM), live births (SINASC), hospital admissions (SIH/SUS), hospital beds (CNES-LT), outpatient procedures (SIA/SUS), oncology cases (Oncology Panel) and vaccination (SI-PNI).</p>
   <h3>How do I download Brazilian health microdata (DATASUS) in R?</h3>
@@ -56,4 +45,6 @@ The package automates data downloading, cleaning, and standardization, enabling 
   <p>Yes. Every function accepts language = "pt" for Portuguese names and labels; the default is "eng" (English).</p>
   <h3>How do I cite datazoom.saude?</h3>
   <p>In R, run citation("datazoom.saude") to get the package reference. The page https://datazoom.com.br/en/citacao/ provides the Data Zoom citation in BibTeX, ABNT, APA and MLA.</p>
-</section>
+</details>
+
+{% include package-notes.html %}
