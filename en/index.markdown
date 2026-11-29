@@ -46,15 +46,15 @@ Our project includes statistical packages in *Stata* and *R* which ease the extr
   {% include github-card.html url="https://github.com/datazoompuc" label="Visit our GitHub project" new_tab=true %}
 </div>
 
-<section class="home-citation" aria-labelledby="home-citation-title">
+<section class="home-info home-citation" aria-labelledby="home-citation-title">
   <h2 id="home-citation-title"><a href="{{ '/en/citacao/' | relative_url }}">How to cite Data Zoom</a></h2>
   <a href="{{ '/en/citacao/' | relative_url }}#examples-of-work-that-used-data-zoom">Explore academic work that used Data Zoom</a>
 </section>
 
 See also the [Data Zoom ecosystem overview]({{ '/en/ecosystem/' | relative_url }}).
 
-<div style="margin: 2rem 0; padding: 1.25rem 1.5rem; border: 1px solid #d9d9d9; border-radius: 8px; background: #f8f9fb;">
-    <h3 style="margin-top: 0;">DataZoom Laboratory</h3>
+<div class="home-info">
+    <h3>DataZoom Laboratory</h3>
     <p style="margin-bottom: 0.75rem;">
         Data Zoom is linked to the <strong>DataZoom Laboratory at PUC-Rio</strong>, which brings together initiatives focused on access to and processing of public data, as well as research activities involving restricted-access data in a secure institutional environment.
     </p>

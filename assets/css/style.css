@@ -397,19 +397,19 @@ a.list-group-item:hover, a.list-group-item:focus{
   justify-content: center;
 }
 
-.home-citation {
-  width: min(100%, 32em);
-  margin: 1.5em auto;
-  padding: 1em 1.25em;
-  border-radius: 10px;
-  background-color: #ecf1f5;
-  text-align: center;
+.home-info {
+  margin: 2rem 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  background-color: #f8f9fb;
 }
 
-.home-citation h2 {
-  margin: 0 0 0.4em;
-  padding: 0;
-  text-align: center;
+.home-info h2,
+.home-info h3 {
+  margin-top: 0;
+  font-family: inherit;
+  font-size: 1.5rem;
   text-transform: none;
 }
 
