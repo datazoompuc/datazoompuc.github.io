@@ -1,0 +1,10 @@
+{% assign questions = site.data.package_faqs[page.ref][page.lang] %}
+{% if questions %}
+<details id="faq" class="package-faq">
+  <summary>{% if page.lang == "pt" %}Perguntas frequentes{% else %}Frequently asked questions{% endif %}</summary>
+  {% for item in questions %}
+  <h3>{{ item.question | escape }}</h3>
+  {{ item.answer | markdownify }}
+  {% endfor %}
+</details>
+{% endif %}

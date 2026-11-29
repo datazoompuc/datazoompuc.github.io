@@ -1,0 +1,167 @@
+dz_saude:
+  pt:
+    - question: O que é o datazoom.saude?
+      answer: >-
+        É um pacote R gratuito para baixar, limpar e padronizar microdados brasileiros
+        de saúde. Está publicado no CRAN e é mantido pelo Data Zoom, do Departamento
+        de Economia da PUC-Rio.
+    - question: Quais dados estão disponíveis no datazoom.saude?
+      answer: >-
+        Por enquanto, estão disponíveis dados de mortalidade (SIM), nascidos vivos
+        (SINASC), internações hospitalares (SIH/SUS), procedimentos ambulatoriais
+        (SIA/SUS), leitos hospitalares (CNES-LT), casos de câncer (Painel de
+        Oncologia) e doses aplicadas de vacinas (SI-PNI).
+    - question: O que posso fazer se os dados que desejo não estiverem disponíveis?
+      answer: >-
+        [Abra uma issue no GitHub](https://github.com/datazoompuc/datazoom.saude/issues/new/choose)
+        para sugerir a inclusão. Diga qual base você procura, de que período e de
+        quais localidades você precisa. Se souber onde os dados são publicados,
+        inclua o link da fonte oficial.
+    - question: Como abrir arquivos .dbc do DATASUS?
+      answer: >-
+        Quando os dados vêm em arquivos `.dbc`, o pacote descompacta esses arquivos
+        automaticamente. Se você já tem um arquivo `.dbc`, use
+        `dbc2dbf_wrapper(input.file, output.file)` para convertê-lo em `.dbf`.
+    - question: Posso ter os nomes das variáveis em português?
+      answer: >-
+        Sim. Nas funções com a opção `language`, use `language = "pt"` para obter
+        nomes e rótulos em português. O padrão é inglês.
+    - question: Como citar o datazoom.saude?
+      answer: >-
+        No R, rode `citation("datazoom.saude")` para obter a referência do pacote.
+        Veja também [como citar o Data Zoom](/pt/citacao/).
+  en:
+    - question: What is datazoom.saude?
+      answer: >-
+        It is a free R package for downloading, cleaning, and standardizing Brazilian
+        health microdata. It is available on CRAN and maintained by Data Zoom at the
+        PUC-Rio Department of Economics.
+    - question: What data is available in datazoom.saude?
+      answer: >-
+        The package currently covers deaths (SIM), live births (SINASC), hospital
+        admissions (SIH/SUS), outpatient procedures (SIA/SUS), hospital beds
+        (CNES-LT), cancer cases (Oncology Panel), and vaccine doses administered
+        (SI-PNI).
+    - question: What can I do if the data I need is unavailable?
+      answer: >-
+        [Open an issue on GitHub](https://github.com/datazoompuc/datazoom.saude/issues/new/choose)
+        to request the data. Tell us which dataset you need and the time period and
+        places it should cover. Include a link to the official source if you have one.
+    - question: How do I open DATASUS .dbc files?
+      answer: >-
+        The package automatically decompresses `.dbc` files when it downloads data
+        in that format. If you already have a `.dbc` file, use
+        `dbc2dbf_wrapper(input.file, output.file)` to convert it to `.dbf`.
+    - question: Can I get variable names in Portuguese?
+      answer: >-
+        Yes. In functions that accept `language`, use `language = "pt"` to get
+        Portuguese names and labels. English is the default.
+    - question: How do I cite datazoom.saude?
+      answer: >-
+        Run `citation("datazoom.saude")` in R to get the package reference.
+        See also [how to cite Data Zoom](/en/citacao/).
+dz_r:
+  pt:
+    - question: O que é o datazoom.social?
+      answer: >-
+        É um pacote R gratuito para baixar e preparar os microdados da PNAD
+        Contínua do IBGE. Está publicado no CRAN e é mantido pelo Data Zoom, do
+        Departamento de Economia da PUC-Rio.
+    - question: Quais dados estão disponíveis no datazoom.social?
+      answer: >-
+        O pacote dá acesso aos microdados trimestrais da PNAD Contínua, com
+        informações sobre trabalho, rendimentos, escolaridade e características
+        dos domicílios. As informações disponíveis variam de acordo com o trimestre.
+    - question: O que posso fazer se os dados que desejo não estiverem disponíveis?
+      answer: >-
+        [Abra uma issue no GitHub](https://github.com/datazoompuc/datazoom.social/issues/new/choose)
+        para sugerir a inclusão. Diga qual base você procura, de que período e de
+        quais localidades você precisa. Se souber onde os dados são publicados,
+        inclua o link da fonte oficial.
+    - question: Posso acompanhar as mesmas pessoas ao longo do tempo?
+      answer: >-
+        Sim. O pacote ajuda a identificar quem foi entrevistado em mais de um
+        trimestre. Assim, você pode estudar mudanças ao longo do tempo, como
+        a entrada e a saída do emprego.
+    - question: Como citar o datazoom.social?
+      answer: >-
+        No R, rode `citation("datazoom.social")` para obter a referência do pacote.
+        Veja também [como citar o Data Zoom](/pt/citacao/).
+  en:
+    - question: What is datazoom.social?
+      answer: >-
+        It is a free R package for downloading and preparing microdata from IBGE's
+        Continuous National Household Sample Survey (PNAD Contínua). It is available
+        on CRAN and maintained by Data Zoom at the PUC-Rio Department of Economics.
+    - question: What data is available in datazoom.social?
+      answer: >-
+        The package gives you access to quarterly PNAD Contínua microdata on work,
+        earnings, education, and household characteristics. The information
+        available varies by quarter.
+    - question: What can I do if the data I need is unavailable?
+      answer: >-
+        [Open an issue on GitHub](https://github.com/datazoompuc/datazoom.social/issues/new/choose)
+        to request the data. Tell us which dataset you need and the time period and
+        places it should cover. Include a link to the official source if you have one.
+    - question: Can I follow the same people over time?
+      answer: >-
+        Yes. The package helps you identify people who were interviewed in more
+        than one quarter. You can use it to study changes over time, such as when
+        people move into or out of employment.
+    - question: How do I cite datazoom.social?
+      answer: >-
+        Run `citation("datazoom.social")` in R to get the package reference.
+        See also [how to cite Data Zoom](/en/citacao/).
+dz_amazonia:
+  pt:
+    - question: O que é o datazoom.amazonia?
+      answer: >-
+        É um pacote R gratuito para baixar e preparar dados sociais, econômicos e
+        ambientais sobre a Amazônia Legal. Está publicado no CRAN e é mantido
+        pelo Data Zoom, do Departamento de Economia da PUC-Rio.
+    - question: Quais dados estão disponíveis no datazoom.amazonia?
+      answer: >-
+        Há dados de desmatamento (PRODES e DETER), cobertura e uso da terra
+        (MapBiomas), clima, emissões de gases de efeito estufa (SEEG), população,
+        produção agropecuária, PIB municipal, comércio exterior, mineração e energia.
+        O manual do pacote lista as bases e explica a cobertura de cada uma.
+    - question: O que posso fazer se os dados que desejo não estiverem disponíveis?
+      answer: >-
+        [Abra uma issue no GitHub](https://github.com/datazoompuc/datazoom.amazonia/issues/new/choose)
+        para sugerir a inclusão. Diga qual base você procura, de que período e de
+        quais localidades você precisa. Se souber onde os dados são publicados,
+        inclua o link da fonte oficial.
+    - question: As bases cobrem só a Amazônia Legal?
+      answer: >-
+        A cobertura depende da fonte. Algumas bases se concentram na Amazônia
+        Legal e outras, como a de PIB municipal do IBGE, permitem consultar dados
+        de todo o Brasil.
+    - question: Como citar o datazoom.amazonia?
+      answer: >-
+        No R, rode `citation("datazoom.amazonia")` para obter a referência do pacote.
+        Veja também [como citar o Data Zoom](/pt/citacao/).
+  en:
+    - question: What is datazoom.amazonia?
+      answer: >-
+        It is a free R package for downloading and preparing social, economic, and
+        environmental data on Brazil's Legal Amazon. It is available on CRAN and
+        maintained by Data Zoom at the PUC-Rio Department of Economics.
+    - question: What data is available in datazoom.amazonia?
+      answer: >-
+        The package covers deforestation (PRODES and DETER), land cover and land use
+        (MapBiomas), climate, greenhouse gas emissions (SEEG), population, agricultural
+        production, municipal GDP, international trade, mining, and energy.
+        The package manual lists the datasets and explains what each one covers.
+    - question: What can I do if the data I need is unavailable?
+      answer: >-
+        [Open an issue on GitHub](https://github.com/datazoompuc/datazoom.amazonia/issues/new/choose)
+        to request the data. Tell us which dataset you need and the time period and
+        places it should cover. Include a link to the official source if you have one.
+    - question: Do the datasets only cover the Legal Amazon?
+      answer: >-
+        Coverage depends on the source. Some datasets focus on the Legal Amazon
+        and others, such as IBGE's municipal GDP data, cover all of Brazil.
+    - question: How do I cite datazoom.amazonia?
+      answer: >-
+        Run `citation("datazoom.amazonia")` in R to get the package reference.
+        See also [how to cite Data Zoom](/en/citacao/).

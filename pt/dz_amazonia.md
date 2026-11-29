@@ -20,4 +20,6 @@ O pacote `datazoom.amazonia`, disponível em **R**, permite o acesso, em um só 
 
 {% include package-links.html %}
 
+{% include package-faq.html %}
+
 {% include package-notes.html %}

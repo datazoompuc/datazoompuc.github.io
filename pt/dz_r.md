@@ -18,4 +18,6 @@ O pacote `datazoom.social`, disponível em **R**, facilita o acesso aos microdad
 
 {% include package-links.html %}
 
+{% include package-faq.html %}
+
 {% include package-notes.html %}

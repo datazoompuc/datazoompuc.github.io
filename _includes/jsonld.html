@@ -5,7 +5,7 @@
        use  jsonld: false  para não emitir nada;
     2. site.data.seo.pages[<chave sem /pt|/en>].jsonld  (_data/seo.yml);
     3. padrão: organization (todas as páginas com layout default).
-  O texto "LANG" no nome é trocado pelo idioma da página (pt|en), p.ex. faq-dz-saude-LANG.
+  A entrada "package-faq" usa as mesmas perguntas e respostas exibidas nas páginas dos pacotes.
   Os arquivos .jsonld são copiados de seo-geo-deliverables/site-deploy/jsonld/ e já trazem
   @context; cada um vira um <script type="application/ld+json"> próprio.
 {%- endcomment -%}
@@ -23,8 +23,12 @@
   {%- assign jl_list = "" | split: "," -%}
 {%- endif -%}
 {%- for jl_name in jl_list -%}
+{%- if jl_name == "package-faq" -%}
+  {%- include jsonld/package-faq.html -%}
+{%- else -%}
 {%- assign jl_file = jl_name | replace: "LANG", jl_lang | prepend: "jsonld/" | append: ".jsonld" %}
 <script type="application/ld+json">
 {% include {{ jl_file }} %}
 </script>
+{%- endif -%}
 {%- endfor -%}

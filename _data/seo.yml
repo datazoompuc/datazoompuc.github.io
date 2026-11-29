@@ -1,7 +1,7 @@
 # _data/seo.yml — metadados de SEO por página do site datazoom.com.br
 # Chave = page.url sem o prefixo de idioma (/pt ou /en). Ex.: /pt/dz_saude/ -> "/dz_saude/".
 # Prioridade em _includes/seo-head.html: page.description (front matter) > este arquivo > site.description.
-# jsonld: nomes dos arquivos em _includes/jsonld/ (sem extensão). "LANG" é trocado por pt/en.
+# jsonld: nomes dos arquivos em _includes/jsonld/ (sem extensão). "package-faq" usa _data/package_faqs.yml.
 
 default_image: /assets/img/hex_dz_outline.png
 
@@ -16,19 +16,19 @@ pages:
       pt: "datazoom.saude: pacote R para baixar microdados do DATASUS — SIM, SINASC, SIH, CNES, SIA, Painel de Oncologia e SI-PNI — limpos e padronizados."
       en: "datazoom.saude: R package to download DATASUS microdata — SIM, SINASC, SIH, CNES, SIA, Oncology Panel and SI-PNI — clean and standardized."
     image: /assets/img/hex_dzsaude.png
-    jsonld: [organization, software-datazoom-saude, dataset-sim, dataset-sinasc, dataset-sih, dataset-cnes-lt, dataset-sia, dataset-po, dataset-si-pni, faq-dz-saude-LANG]
+    jsonld: [organization, software-datazoom-saude, dataset-sim, dataset-sinasc, dataset-sih, dataset-cnes-lt, dataset-sia, dataset-po, dataset-si-pni, package-faq]
   "/dz_amazonia/":
     description:
       pt: "datazoom.amazonia: pacote R com dados da Amazônia Legal — desmatamento (PRODES, DETER), MapBiomas, IBAMA, SEEG, clima, agropecuária, PIB e comércio."
       en: "datazoom.amazonia: R package for Legal Amazon data — deforestation (PRODES, DETER), MapBiomas, IBAMA, SEEG, climate, agriculture, GDP and trade."
     image: /assets/img/hex_dzam.png
-    jsonld: [organization, software-datazoom-amazonia, dataset-prodes, dataset-deter, dataset-mapbiomas]
+    jsonld: [organization, software-datazoom-amazonia, dataset-prodes, dataset-deter, dataset-mapbiomas, package-faq]
   "/dz_r/":
     description:
       pt: "datazoom.social: pacote R para baixar microdados da PNAD Contínua (IBGE) e montar painéis de indivíduos entre trimestres."
       en: "datazoom.social: R package to download PNAD Contínua (IBGE) microdata and build individual-level panels across quarters."
     image: /assets/img/hex_dz_outline.png
-    jsonld: [organization, software-datazoom-social, dataset-pnadc]
+    jsonld: [organization, software-datazoom-social, dataset-pnadc, package-faq]
   "/dz_stata/":
     description:
       pt: "datazoom_social para Stata: lê microdados do IBGE — Censo 1970–2022, PNAD, PNAD Contínua, PME, PNS, POF — com compatibilização e painéis."

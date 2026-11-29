@@ -20,4 +20,6 @@ The `datazoom.amazonia` R package provides access to processed datasets on the B
 
 {% include package-links.html %}
 
+{% include package-faq.html %}
+
 {% include package-notes.html %}

@@ -18,4 +18,6 @@ The `datazoom.social` R package helps researchers access PNAD Contínua microdat
 
 {% include package-links.html %}
 
+{% include package-faq.html %}
+
 {% include package-notes.html %}
