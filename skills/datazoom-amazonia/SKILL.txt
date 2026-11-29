@@ -17,6 +17,6 @@ description: Help with Brazilian Amazon data in R. Use to find and analyze publi
 
 ## Official references
 
-- [Package manual, source vignettes, and function reference](https://datazoom.com.br/datazoom.amazonia/)
+- [Package manual and source vignettes](https://datazoom.com.br/datazoom.amazonia/) and [function reference](https://datazoom.com.br/datazoom.amazonia/reference/index.html)
 - [Página do pacote em português](https://datazoom.com.br/pt/dz_amazonia/) and [English package page](https://datazoom.com.br/en/dz_amazonia/)
 - [CRAN release](https://cran.r-project.org/package=datazoom.amazonia) and [source repository](https://github.com/datazoompuc/datazoom.amazonia)

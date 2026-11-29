@@ -43,7 +43,7 @@ library(datazoom.saude)
 deaths_rj <- load_mortality(dataset = "general", time_period = 2022, states = "RJ")
 ```
 
-[Package page](/en/dz_saude/) · [Manual](https://datazoom.com.br/datazoom.saude/) · [User guide](/en/dz_saude/guide/) · [GitHub](https://github.com/datazoompuc/datazoom.saude)
+[Package page](/en/dz_saude/) · [GitHub](https://github.com/datazoompuc/datazoom.saude)
 
 ## datazoom.amazonia: Legal Amazon data in R
 
@@ -61,7 +61,7 @@ deforestation <- load_prodes(dataset = "deforestation", raw_data = FALSE,
 
 The package is part of the **Amazônia 2030** initiative and feeds the [Data Zoom Amazônia interactive visualizations](https://datazoom.com.br/amazonia/en/viz/).
 
-[Package page](/en/dz_amazonia/) · [Manual](https://datazoom.com.br/datazoom.amazonia/) · [GitHub](https://github.com/datazoompuc/datazoom.amazonia)
+[Package page](/en/dz_amazonia/) · [GitHub](https://github.com/datazoompuc/datazoom.amazonia)
 
 ## datazoom.social: PNAD Contínua panel data in R
 
@@ -73,7 +73,7 @@ library(datazoom.social)
 load_pnadc(save_to = "C:/data/pnadc", years = 2022:2023, panel = "advanced_3")
 ```
 
-[Package page](/en/dz_r/) · [Manual](https://datazoom.com.br/datazoom.social/) · [GitHub](https://github.com/datazoompuc/datazoom.social)
+[Package page](/en/dz_r/) · [GitHub](https://github.com/datazoompuc/datazoom.social)
 
 ## datazoom_social: IBGE microdata in Stata
 
@@ -175,6 +175,5 @@ No. The packages are for R and Stata.
 
 - Repositories: [datazoom.saude](https://github.com/datazoompuc/datazoom.saude), [datazoom.amazonia](https://github.com/datazoompuc/datazoom.amazonia), [datazoom.social](https://github.com/datazoompuc/datazoom.social), [datazoom_social_Stata](https://github.com/datazoompuc/datazoom_social_Stata) (README and NAMESPACE).
 - CRAN: [datazoom.saude](https://cran.r-project.org/package=datazoom.saude), [datazoom.amazonia](https://cran.r-project.org/package=datazoom.amazonia), [datazoom.social](https://cran.r-project.org/package=datazoom.social).
-- datazoom.amazonia pkgdown documentation: [datazoom.com.br/datazoom.amazonia](https://datazoom.com.br/datazoom.amazonia/).
 - Downloads: [cranlogs](https://cranlogs.r-pkg.org/), 2026-10-17 to 2026-11-15.
 - Team and publications citing Data Zoom: `_data/equipe.yml` and `_data/citacoes.yml` in the datazoom.com.br website repository.

@@ -1,8 +1,5 @@
 dz_saude:
   name: datazoom.saude
-  guide:
-    pt: /pt/dz_saude/guia/
-    en: /en/dz_saude/guide/
 dz_r:
   name: datazoom.social
   visualizations:

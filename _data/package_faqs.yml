@@ -124,7 +124,6 @@ dz_amazonia:
         Há dados de desmatamento (PRODES e DETER), cobertura e uso da terra
         (MapBiomas), clima, emissões de gases de efeito estufa (SEEG), população,
         produção agropecuária, PIB municipal, comércio exterior, mineração e energia.
-        O manual do pacote lista as bases e explica a cobertura de cada uma.
     - question: O que posso fazer se os dados que desejo não estiverem disponíveis?
       answer: >-
         [Abra uma issue no GitHub](https://github.com/datazoompuc/datazoom.amazonia/issues/new/choose)
@@ -151,7 +150,6 @@ dz_amazonia:
         The package covers deforestation (PRODES and DETER), land cover and land use
         (MapBiomas), climate, greenhouse gas emissions (SEEG), population, agricultural
         production, municipal GDP, international trade, mining, and energy.
-        The package manual lists the datasets and explains what each one covers.
     - question: What can I do if the data I need is unavailable?
       answer: >-
         [Open an issue on GitHub](https://github.com/datazoompuc/datazoom.amazonia/issues/new/choose)
