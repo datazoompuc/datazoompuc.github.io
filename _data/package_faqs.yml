@@ -80,9 +80,10 @@ dz_r:
         inclua o link da fonte oficial.
     - question: Posso acompanhar as mesmas pessoas ao longo do tempo?
       answer: >-
-        Sim. O pacote ajuda a identificar quem foi entrevistado em mais de um
-        trimestre. Assim, você pode estudar mudanças ao longo do tempo, como
-        a entrada e a saída do emprego.
+        Sim. No painel da PNAD Contínua, `id_dom` identifica o domicílio. Para
+        acompanhar a mesma pessoa entre trimestres, use `id_ind` no método básico
+        ou `id_rs1`, `id_rs2` ou `id_rs3` no método avançado correspondente.
+        Assim, você pode estudar mudanças como a entrada ou a saída do emprego.
     - question: Como citar o datazoom.social?
       answer: >-
         No R, rode `citation("datazoom.social")` para obter a referência do pacote.
@@ -105,9 +106,10 @@ dz_r:
         places it should cover. Include a link to the official source if you have one.
     - question: Can I follow the same people over time?
       answer: >-
-        Yes. The package helps you identify people who were interviewed in more
-        than one quarter. You can use it to study changes over time, such as when
-        people move into or out of employment.
+        Yes. In the PNAD Contínua panel, `id_dom` identifies the household. To follow
+        the same person across quarters, use `id_ind` with the basic method or
+        `id_rs1`, `id_rs2`, or `id_rs3` with the corresponding advanced method.
+        You can use these identifiers to study changes such as moving into or out of employment.
     - question: How do I cite datazoom.social?
       answer: >-
         Run `citation("datazoom.social")` in R to get the package reference.
