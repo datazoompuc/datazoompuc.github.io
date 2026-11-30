@@ -15,7 +15,7 @@ fontes: "DESCRIPTION, NAMESPACE, R/*.R, vignettes/ and inst/extdata/manifest/v1/
 
 # How to download DATASUS microdata in R with datazoom.saude
 
-> **Short answer:** to download Brazilian DATASUS microdata in R, install **datazoom.saude** with `install.packages(c("datazoom.saude", "foreign", "RCurl"))` and call the function for the system you need: `load_mortality()` (SIM), `load_births()` (SINASC), `load_hospital_admissions()` (SIH), `load_outpatient_procedures()` (SIA), `load_hospital_beds()` (CNES-LT), `load_oncology_case()` (Oncology Panel) or `load_vaccines()` (SI-PNI). Each function downloads the `.dbc` files from the DATASUS FTP server, decompresses them, stacks the requested states and years, and returns a clean tibble with English (`language = "eng"`) or Portuguese (`language = "pt"`) variable names.
+Find the DATASUS system you need in the table below. Then install the package and use the examples to select the periods and geographic areas available for that system.
 
 **datazoom.saude** is a free R package (MIT license) from **Data Zoom**, a project of the PUC-Rio Department of Economics in Rio de Janeiro, Brazil. Version 0.1.1 has been on CRAN since 6 October 2026 (DOI [10.32614/CRAN.package.datazoom.saude](https://doi.org/10.32614/CRAN.package.datazoom.saude)). Source code: [github.com/datazoompuc/datazoom.saude](https://github.com/datazoompuc/datazoom.saude).
 

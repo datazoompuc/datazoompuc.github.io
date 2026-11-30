@@ -1,0 +1,22 @@
+---
+# Publish the Markdown payload as plain text with its own front matter intact.
+layout: null
+permalink: /skills/datazoom-saude/SKILL.md
+---
+---
+name: datazoom-saude
+description: Help with public Brazilian DATASUS microdata in R. Use for mortality, births, hospital admissions, outpatient procedures, hospital beds, oncology, vaccination, or DATASUS DBC files.
+---
+
+# datazoom.saude
+
+1. Choose the function for the source. Use `load_mortality()` for SIM, `load_births()` for SINASC, `load_hospital_admissions()` for SIH/SUS, `load_outpatient_procedures()` for SIA/SUS, and `load_hospital_beds()` for CNES-LT. Use `load_oncology_case()` for the Oncology Panel and `load_vaccines()` for SI-PNI.
+2. Check the function reference for supported years, geographic filters, and dataset codes. Confirm whether cleaned output represents individual records or aggregates before interpreting counts. For example, the mortality loader aggregates by municipality of occurrence when `keep_all = FALSE`.
+3. Use a small example when demonstrating a download, such as `datazoom.saude::load_births(time_period = 2023, states = "RJ")`. Check the vaccine vignette for the source and file requirements for the requested year.
+4. Cite the package with `citation("datazoom.saude")` and identify the original DATASUS system in the analysis.
+
+## Official references
+
+- [Package manual and function reference](https://datazoom.com.br/datazoom.saude/)
+- [Guia em português](https://datazoom.com.br/pt/dz_saude/guia/) and [English guide](https://datazoom.com.br/en/dz_saude/guide/)
+- [CRAN release](https://cran.r-project.org/package=datazoom.saude) and [source repository](https://github.com/datazoompuc/datazoom.saude)

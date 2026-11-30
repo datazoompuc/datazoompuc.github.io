@@ -15,7 +15,7 @@ fontes: "DESCRIPTION, NAMESPACE, R/*.R, vignettes/ e inst/extdata/manifest/v1/da
 
 # Como baixar microdados do DATASUS no R com o datazoom.saude
 
-> **Resposta direta:** para baixar microdados do DATASUS no R, instale o pacote **datazoom.saude** com `install.packages(c("datazoom.saude", "foreign", "RCurl"))` e chame a função do sistema que você quer: `load_mortality()` (SIM), `load_births()` (SINASC), `load_hospital_admissions()` (SIH), `load_outpatient_procedures()` (SIA), `load_hospital_beds()` (CNES-LT), `load_oncology_case()` (Painel de Oncologia) ou `load_vaccines()` (SI-PNI). Cada função baixa os arquivos `.dbc` do FTP do DATASUS, descompacta, junta os estados e anos pedidos e devolve um `tibble` tratado, com nomes de variáveis em inglês (`language = "eng"`) ou em português (`language = "pt"`).
+Escolha na tabela abaixo o sistema do DATASUS que você precisa. Em seguida, instale o pacote e use os exemplos para selecionar o período e a área geográfica disponíveis para aquele sistema.
 
 O **datazoom.saude** é um pacote R gratuito (licença MIT) do **Data Zoom**, projeto do Departamento de Economia da PUC-Rio. A versão 0.1.1 está no CRAN desde 6 de outubro de 2026 (DOI [10.32614/CRAN.package.datazoom.saude](https://doi.org/10.32614/CRAN.package.datazoom.saude)). O código fica em [github.com/datazoompuc/datazoom.saude](https://github.com/datazoompuc/datazoom.saude).
 

@@ -12,12 +12,12 @@ image: "/assets/img/hex_dz_outline.png"
 
 # Data Zoom Social R
 
-<img src="{{ site.baseurl }}/assets/img/hex_dz_outline.png" alt="Data Zoom Social R" class="logo-item">
+<img src="{{ site.baseurl }}/assets/img/hex_dz_outline.png" alt="Data Zoom Social R" class="logo-item package-logo">
 
-O [pacote `datazoom.social`](https://github.com/datazoompuc/datazoom.social), disponível em **R**, facilita o acesso aos microdados da PNAD Contínua. O pacote implementa um algoritmo de identificação, que permite acompanhar os entrevistados da pesquisa ao longo do tempo. Os dados tratados pelo pacote alimentam as [visualizações interativas sobre o mercado de trabalho](https://datazoomamazonia.com.br/visualizacoes/mercado-de-trabalho/) do Data Zoom Amazônia.
+O pacote `datazoom.social`, disponível em **R**, facilita o acesso aos microdados da PNAD Contínua. O pacote identifica os entrevistados para acompanhá-los ao longo do tempo. Os dados tratados alimentam as visualizações sobre o mercado de trabalho do Data Zoom Amazônia.
 
-<div class="logo-container-small" style="position: relative;">
-    <h2> Acesse o pacote no GitHub </h2>
-    <img src="{{ site.baseurl }}/assets/img/github-mark.png" alt="GitHub">
-    <a href="https://github.com/datazoompuc/datazoom.social" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1;" target="_blank"></a>
-</div>
+{% include package-links.html %}
+
+{% include package-faq.html %}
+
+{% include package-notes.html %}

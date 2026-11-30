@@ -380,6 +380,87 @@ a.list-group-item:hover, a.list-group-item:focus{
 	margin-bottom:30px;
 }
 
+.package-links,
+.package-notes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em 1.25em;
+}
+
+.package-links {
+  align-items: stretch;
+  margin: 1.5em 0;
+}
+
+.home-github {
+  justify-content: center;
+}
+
+.home-info {
+  margin: 2rem 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  background-color: #f8f9fb;
+}
+
+.home-info h2,
+.home-info h3 {
+  margin-top: 0;
+  font-family: inherit;
+  font-size: 1.5rem;
+  text-transform: none;
+}
+
+.home-citation h2 a {
+  font-weight: inherit;
+}
+
+.home-citation a,
+.package-notes a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.package-notes {
+  margin: 2em 0 1.5em;
+  padding-top: 0.85em;
+  border-top: 1px solid #dce3e8;
+  color: #4b5660;
+  font-size: 0.9em;
+}
+
+.package-notes small {
+  font-size: 1em;
+}
+
+.package-faq {
+  margin: 1.5em 0;
+}
+
+.package-faq summary {
+  display: list-item;
+  width: fit-content;
+  color: #336699;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.package-faq summary:hover,
+.package-faq summary:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .logo-item.package-logo {
+    display: block;
+    float: none;
+    width: 110px;
+    margin: 0 auto 1.5em;
+  }
+}
+
 .comandos{
 	font-size:14px;
 	color:#369;
@@ -610,6 +691,46 @@ a.tel-link{
     cursor: pointer;
     transform: translateY(-5px);
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.package-links .logo-container-small {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: min(100%, 18em);
+  margin: 0;
+  padding: 14px 16px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.95em;
+  font-weight: 700;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.home-github .logo-container-small {
+  width: min(100%, 20em);
+}
+
+.package-links .logo-container-small:focus-visible {
+  outline: 2px solid #369;
+  outline-offset: 3px;
+}
+
+.package-links .logo-container-small img {
+  max-height: 44px;
+}
+
+.package-links .package-link-visualizations img {
+  width: 220px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .package-links .logo-container-small,
+  .package-links .logo-container-small img {
+    transition: none;
+    transform: none;
+  }
 }
         
         .logo-container > div {

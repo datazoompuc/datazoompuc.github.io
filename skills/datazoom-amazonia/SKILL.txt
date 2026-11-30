@@ -1,0 +1,22 @@
+---
+# Publish the Markdown payload as plain text with its own front matter intact.
+layout: null
+permalink: /skills/datazoom-amazonia/SKILL.md
+---
+---
+name: datazoom-amazonia
+description: Help with Brazilian Amazon data in R. Use to find and analyze public datasets on deforestation, land use, climate, population, agriculture, mining, energy, or trade.
+---
+
+# datazoom.amazonia
+
+1. Choose a loader for the source and research question. Start with `load_prodes()` or `load_deter()` for deforestation, `load_mapbiomas()` for land use, and the package reference for other topics and providers.
+2. Check the supported datasets, time periods, geographic levels, and output formats in the reference. Confirm whether a series covers the Legal Amazon or all of Brazil before filtering or joining it.
+3. For an example of treated PRODES data, use `datazoom.amazonia::load_prodes(dataset = "deforestation", raw_data = FALSE, time_period = 2025)`. Match geographic identifiers and units before comparing or combining sources.
+4. Cite the package with `citation("datazoom.amazonia")` and identify each original data provider.
+
+## Official references
+
+- [Package manual and source vignettes](https://datazoom.com.br/datazoom.amazonia/) and [function reference](https://datazoom.com.br/datazoom.amazonia/reference/index.html)
+- [Página do pacote em português](https://datazoom.com.br/pt/dz_amazonia/) and [English package page](https://datazoom.com.br/en/dz_amazonia/)
+- [CRAN release](https://cran.r-project.org/package=datazoom.amazonia) and [source repository](https://github.com/datazoompuc/datazoom.amazonia)

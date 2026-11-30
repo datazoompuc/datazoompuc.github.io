@@ -1,0 +1,22 @@
+---
+# Publish the Markdown payload as plain text with its own front matter intact.
+layout: null
+permalink: /skills/datazoom-social/SKILL.md
+---
+---
+name: datazoom-social
+description: Help with IBGE PNAD Contínua in R. Use to download quarterly survey microdata, choose a panel identification algorithm, or work with existing PNAD Contínua files.
+---
+
+# datazoom.social
+
+1. Identify the years, quarters, variables, and whether the analysis needs a longitudinal panel. Use `load_pnadc()` to download microdata and review `build_pnadc_panel()` when the files are already available.
+2. Set a writable `save_to` directory. For a small cross-sectional example, use `datazoom.social::load_pnadc(save_to = "pnadc", years = 2023, quarters = 1, panel = "none")`.
+3. Check the panel options in the installed version before choosing an algorithm. Record the algorithm, survey quarters, unit of analysis, and the relevant IBGE survey weights when documenting the result. Panel identifiers link survey records and do not identify individuals by name.
+4. Cite the package with `citation("datazoom.social")` and credit IBGE as the data producer.
+
+## Official references
+
+- [Package manual, download vignette, and panel vignette](https://datazoom.com.br/datazoom.social/)
+- [Página do pacote em português](https://datazoom.com.br/pt/dz_r/) and [English package page](https://datazoom.com.br/en/dz_r/)
+- [CRAN release](https://cran.r-project.org/package=datazoom.social) and [source repository](https://github.com/datazoompuc/datazoom.social)

@@ -1,0 +1,4 @@
+<a class="logo-container-small" href="{{ include.url | escape }}"{% if include.new_tab %} target="_blank" rel="noopener"{% endif %}>
+  <span>{{ include.label | escape }}</span>
+  <img src="{{ '/assets/img/github-mark.png' | relative_url }}" alt="">
+</a>
