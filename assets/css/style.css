@@ -413,11 +413,10 @@ a.list-group-item:hover, a.list-group-item:focus{
   text-transform: none;
 }
 
-.home-citation h2 a {
-  font-weight: inherit;
+.home-citation p {
+  margin: 0.75rem 0 0;
 }
 
-.home-citation a,
 .package-notes a {
   text-decoration: underline;
   text-underline-offset: 0.15em;

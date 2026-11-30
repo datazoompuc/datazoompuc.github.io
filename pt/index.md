@@ -47,11 +47,10 @@ Nossos produtos incluem pacotes estatísticos no *Stata* e no *R* que facilitam 
 </div>
 
 <section class="home-info home-citation" aria-labelledby="home-citation-title">
-  <h2 id="home-citation-title"><a href="{{ '/pt/citacao/' | relative_url }}">Como citar o Data Zoom</a></h2>
-  <a href="{{ '/pt/citacao/' | relative_url }}#exemplos-de-trabalhos-que-utilizaram-o-data-zoom">Conheça os trabalhos acadêmicos que usaram o Data Zoom</a>
+  <h2 id="home-citation-title">Como citar o Data Zoom</h2>
+  <p>Usou o Data Zoom para o seu trabalho? Cite o Data Zoom. <a href="{{ '/pt/citacao/' | relative_url }}">Veja como citar</a>.</p>
+  <p><a href="{{ '/pt/citacao/' | relative_url }}#exemplos-de-trabalhos-que-utilizaram-o-data-zoom">Conheça outros trabalhos que usaram o Data Zoom</a></p>
 </section>
-
-Veja também a [visão geral do ecossistema Data Zoom]({{ '/pt/ecossistema/' | relative_url }}).
 
 <div class="home-info">
     <h3>Laboratório DataZoom</h3>
