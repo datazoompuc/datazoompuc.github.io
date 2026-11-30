@@ -47,11 +47,10 @@ Our project includes statistical packages in *Stata* and *R* which ease the extr
 </div>
 
 <section class="home-info home-citation" aria-labelledby="home-citation-title">
-  <h2 id="home-citation-title"><a href="{{ '/en/citacao/' | relative_url }}">How to cite Data Zoom</a></h2>
-  <a href="{{ '/en/citacao/' | relative_url }}#examples-of-work-that-used-data-zoom">Explore academic work that used Data Zoom</a>
+  <h2 id="home-citation-title">How to cite Data Zoom</h2>
+  <p>Used Data Zoom in your work? Cite Data Zoom. <a href="{{ '/en/citacao/' | relative_url }}">See how to cite it</a>.</p>
+  <p><a href="{{ '/en/citacao/' | relative_url }}#examples-of-work-that-used-data-zoom">Explore other work that used Data Zoom</a></p>
 </section>
-
-See also the [Data Zoom ecosystem overview]({{ '/en/ecosystem/' | relative_url }}).
 
 <div class="home-info">
     <h3>DataZoom Laboratory</h3>
