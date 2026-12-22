@@ -7,12 +7,12 @@ description: "Pacote R que baixa a PNAD Contínua do IBGE e identifica os mesmos
 locale: "pt_BR"
 ref: "dz_r"
 permalink: "/pt/dz_r/"
-image: "/assets/img/hex_dz_outline.png"
+image: "/assets/img/hex_dzsocial.png"
 ---
 
 # Data Zoom Social R
 
-<img src="{{ site.baseurl }}/assets/img/hex_dz_outline.png" alt="Data Zoom Social R" class="logo-item package-logo">
+<img src="{{ site.baseurl }}/assets/img/hex_dzsocial.png" alt="Data Zoom Social R" class="logo-item package-logo">
 
 O pacote `datazoom.social`, disponível em **R**, facilita o acesso aos microdados da PNAD Contínua. O pacote identifica os entrevistados para acompanhá-los ao longo do tempo. Os dados tratados alimentam as visualizações sobre o mercado de trabalho do Data Zoom Amazônia.
 

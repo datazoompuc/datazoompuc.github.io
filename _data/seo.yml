@@ -27,7 +27,7 @@ pages:
     description:
       pt: "datazoom.social: pacote R para baixar microdados da PNAD Contínua (IBGE) e montar painéis de indivíduos entre trimestres."
       en: "datazoom.social: R package to download PNAD Contínua (IBGE) microdata and build individual-level panels across quarters."
-    image: /assets/img/hex_dz_outline.png
+    image: /assets/img/hex_dzsocial.png
     jsonld: [organization, software-datazoom-social, dataset-pnadc, package-faq]
   "/dz_stata/":
     description:
