@@ -23,7 +23,7 @@ permalink: "/en/"
     <div>
         <h3>Data Zoom Social R</h3>
         <a href="{{ site.baseurl }}/{{ page.lang }}/dz_r/">
-            <img src="{{ site.baseurl }}/assets/img/hex_dz_outline.png" alt="DZ Logo">
+            <img src="{{ site.baseurl }}/assets/img/hex_dzsocial.png" alt="DZSOCIAL Logo">
         </a>
     </div>
     <div>
